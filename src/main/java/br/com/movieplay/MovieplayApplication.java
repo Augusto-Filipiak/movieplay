@@ -1,0 +1,13 @@
+package br.com.movieplay;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class MovieplayApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(MovieplayApplication.class, args);
+	}
+
+}
